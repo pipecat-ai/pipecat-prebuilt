@@ -17,6 +17,27 @@ Users should install:
 pip install pipecat-ai-prebuilt
 ```
 
+## [1.6.0] - 2026-12-10
+
+### Changed
+
+- Updated client dependencies to:
+  - `@pipecat-ai/client-js` to `1.19.0`
+  - `@pipecat-ai/client-react` to `1.12.1`
+  - `@pipecat-ai/daily-transport` to `1.8.0`
+  - `@pipecat-ai/livekit-transport` to `1.2.0`
+  - `@pipecat-ai/moq-transport` to `0.4.0`
+  - `@pipecat-ai/small-webrtc-transport` to `1.12.0`
+  - `@pipecat-ai/websocket-transport` to `1.9.0`
+
+### Fixed
+
+- Reconnecting after a disconnect now re-initializes devices, so the session
+  starts the same way as the first load.
+- Fixed bot audio not playing on iOS Safari by syncing the audio unlock from
+  Pipecat UI.
+- The event stream now ignores the new audio level events.
+
 ## [1.5.0] - 2026-11-24
 
 ### Changed
