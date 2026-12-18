@@ -19,6 +19,28 @@ pip install pipecat-ai-prebuilt
 
 ## [Unreleased]
 
+### Added
+
+- The conversation panel now labels each speaker by name when the bot reports
+  speakers (RTVI 2.5.0+): the voices of a bot that speaks with several, or
+  users told apart by STT diarization. Each speaker's part of a turn gets its
+  own row, labelled with the name the bot sends, and later speakers get their
+  own colors. Bots that don't report speakers look the same as before.
+
+### Changed
+
+- Updated client dependencies to:
+  - `@pipecat-ai/client-js` to `1.20.0`
+  - `@pipecat-ai/client-react` to `1.13.0`
+  - `@pipecat-ai/daily-transport` to `1.9.0`
+  - `@pipecat-ai/livekit-transport` to `1.2.1`
+  - `@pipecat-ai/moq-transport` to `0.4.1`
+  - `@pipecat-ai/small-webrtc-transport` to `1.12.1`
+  - `@pipecat-ai/websocket-transport` to `1.9.1`
+- Synced the conversation components from Pipecat UI, which add speaker
+  labels and an opt-in backchannel display. The console leaves backchannels
+  off.
+
 ### Fixed
 
 - Fixed `PipecatPrebuiltUI` returning 404 for every file when the package is
