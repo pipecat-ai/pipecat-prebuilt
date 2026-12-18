@@ -17,7 +17,7 @@ Users should install:
 pip install pipecat-ai-prebuilt
 ```
 
-## [Unreleased]
+## [1.7.0] - 2026-12-18
 
 ### Added
 
