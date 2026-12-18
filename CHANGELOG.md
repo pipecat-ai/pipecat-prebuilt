@@ -19,6 +19,14 @@ pip install pipecat-ai-prebuilt
 
 ## [Unreleased]
 
+### Added
+
+- The conversation panel now labels each speaker by name when the bot reports
+  speakers (RTVI 2.5.0+): the voices of a bot that speaks with several, or
+  users told apart by STT diarization. Each speaker's part of a turn gets its
+  own row, labelled with the name the bot sends, and later speakers get their
+  own colors. Bots that don't report speakers look the same as before.
+
 ### Changed
 
 - Updated client dependencies to:
@@ -29,11 +37,9 @@ pip install pipecat-ai-prebuilt
   - `@pipecat-ai/moq-transport` to `0.4.1`
   - `@pipecat-ai/small-webrtc-transport` to `1.12.1`
   - `@pipecat-ai/websocket-transport` to `1.9.1`
-- Synced the conversation components from Pipecat UI. They add opt-in
-  `splitBySpeaker` and `includeBackchannel` props, which label each speaker by
-  name and color and show backchannels (short reactions such as "mhm") as a
-  quiet aside. The console doesn't turn them on yet, so the conversation panel
-  looks the same as before.
+- Synced the conversation components from Pipecat UI, which add speaker
+  labels and an opt-in backchannel display. The console leaves backchannels
+  off.
 
 ### Fixed
 

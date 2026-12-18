@@ -344,6 +344,9 @@ function Home() {
         titleText="Pipecat Playground"
         headerSlot={headerControls}
         onClient={onClient}
+        // Label each speaker's part of a turn with the name the bot sends
+        // (RTVI 2.5.0+). Bots that don't report speakers render as before.
+        conversationProps={{ splitBySpeaker: true }}
       />
     </div>
   );
