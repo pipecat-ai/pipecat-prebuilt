@@ -21,6 +21,7 @@ classifiers = [
 # List your package dependencies
 dependencies = [
     "fastapi[all]",  # Required at runtime
+    "starlette>=0.24",  # StaticFiles(follow_symlink=...)
 ]
 
 [dependency-groups]

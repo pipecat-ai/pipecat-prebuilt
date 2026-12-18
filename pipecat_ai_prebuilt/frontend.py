@@ -26,4 +26,7 @@ if not dist_dir:
         "Static frontend build not found. Please run `npm run build` in the client directory."
     )
 
-PipecatPrebuiltUI = StaticFiles(directory=dist_dir, html=True)
+# Installers such as uv (link-mode = "symlink") install each file as a symlink
+# into a shared cache, outside dist_dir; StaticFiles serves those only with
+# follow_symlink=True.
+PipecatPrebuiltUI = StaticFiles(directory=dist_dir, html=True, follow_symlink=True)
