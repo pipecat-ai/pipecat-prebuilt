@@ -548,6 +548,7 @@ version = "1.6.0"
 source = { editable = "." }
 dependencies = [
     { name = "fastapi", extra = ["all"] },
+    { name = "starlette" },
 ]
 
 [package.dev-dependencies]
@@ -557,7 +558,10 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "fastapi", extras = ["all"] }]
+requires-dist = [
+    { name = "fastapi", extras = ["all"] },
+    { name = "starlette", specifier = ">=0.24" },
+]
 
 [package.metadata.requires-dev]
 dev = [
