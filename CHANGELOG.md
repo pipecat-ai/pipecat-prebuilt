@@ -17,6 +17,13 @@ Users should install:
 pip install pipecat-ai-prebuilt
 ```
 
+## [Unreleased]
+
+### Fixed
+
+- Fixed `PipecatPrebuiltUI` returning 404 for every file when the package is
+  installed with symlinks, such as uv's `link-mode = "symlink"`.
+
 ## [1.6.0] - 2026-12-10
 
 ### Changed
