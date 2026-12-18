@@ -140,6 +140,17 @@ export interface ConversationProps extends Omit<
   noFunctionCalls?: boolean;
   /** Controls how bot message text is rendered. */
   textRenderMode?: TextRenderMode;
+  /**
+   * Give each speaker's run of a turn its own message, labelled with the
+   * speaker's name: diarized users, or the voices of a bot that speaks with
+   * several (RTVI 2.5.0+).
+   */
+  splitBySpeaker?: boolean;
+  /**
+   * Show backchannels, short reactions said while someone else talks, such as
+   * the user's "mhm" or one of the bot's voices saying "oh no".
+   */
+  includeBackchannel?: boolean;
 }
 
 /**
@@ -150,6 +161,8 @@ export function Conversation({
   noFunctionCalls = false,
   textRenderMode,
   aggregationMetadata,
+  splitBySpeaker,
+  includeBackchannel,
   ...props
 }: ConversationProps) {
   const transportState = usePipecatClientTransportState();
@@ -163,6 +176,8 @@ export function Conversation({
   const { messages: allMessages } = usePipecatConversation({
     aggregationMetadata,
     botOutputFilter,
+    splitBySpeaker,
+    includeBackchannel,
   });
   const { botOutputSupported } = useConversationContext();
 
